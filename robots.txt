@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://dongjakprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:6377e2aee7c543d0c8a7eb39bafd356bcf136c286700532e56ddfbb773051383:rLrYyw4MxGhimmzPahYVGQ==
